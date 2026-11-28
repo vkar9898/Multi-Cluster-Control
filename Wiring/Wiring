@@ -1,7 +1,7 @@
-# Sensor cable — edit any property or use the visual inspector.
+# Multi-Cluster-Control cluster harnesses.
 metadata:
   title: Multi-Cluster-Control_WIRING
-  description: Four conductors between a sensor and its controller.
+  description: Four connectors between the PCB and the Cluster.
 
 connectors:
   W126:
@@ -106,9 +106,10 @@ connectors:
       - Right turn
       - Left turn
       - Charge
-      - O/D off
+      - Seatbelt
+      - 4WD
   GT86:
-    type: Connector
+    type: Cluster
     pincount: 18
     pinlabels:
       - RED/WHT
@@ -147,7 +148,7 @@ connectors:
       - ""
       - Seatbelt
   F10:
-    type: Connector
+    type: Cluster
     pincount: 8
     pinlabels:
       - Pin 1
@@ -165,38 +166,29 @@ connectors:
       - GND
       - CAN-H
       - CAN-L
+      - GND
 
 cables:
   20 core cable:
     wirecount: 20
+    color_code: IEC
     gauge: 20 AWG
-    length: 0.5
-    colors: [ RD, BK, YE, GN ]
-    wirelabels:
-      - ""
-      - ""
-      - ""
-      - ""
+    length: 1
   W1:
     wirecount: 20
     color_code: IEC
     gauge: 20 AWG
-    length: 0.5
-  W2:
-    wirecount: 2
-    color_code: IEC
-    gauge: 20 AWG
-    length: 0.5
+    length: 1
   W3:
-    wirecount: 18
+    wirecount: 14
     color_code: IEC
-    gauge: 20 AWG
-    length: 0.5
+    gauge: 22 AWG
+    length: 1
   W4:
-    wirecount: 8
+    wirecount: 10
     color_code: IEC
-    gauge: 20 AWG
-    length: 0.5
+    gauge: 22 AWG
+    length: 1
 
 connections:
   - - W126:
@@ -334,8 +326,6 @@ connections:
     - W1: 18
   - - X-90: 19
     - W1: 17
-  - - X-90: 21
-    - W1: 19
   - - W1: 3
     - CN2: 3
   - - W1: 4
@@ -366,11 +356,16 @@ connections:
     - CN2: 16
   - - W1: 17
     - CN2: 17
-  - - W2
   - - X-90: 22
-    - W2: 1
+    - W1: 19
   - - X-90: 23
-    - W2: 2
+    - W1: 20
+  - - W1: 18
+    - CN2: 18
+  - - W1: 19
+    - CN2: 19
+  - - W1: 20
+    - CN2: 20
   - - GT86
   - - W3
   - - CN3
@@ -455,7 +450,3 @@ connections:
     - CN3: 14
   - - W3: 13
     - CN3: 16
-  - - W2: 2
-    - CN3: 9
-  - - W2: 1
-    - CN3: 8
