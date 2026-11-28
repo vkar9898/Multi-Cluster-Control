@@ -21,7 +21,6 @@ I made this project mostly because I had a lot of car dashboards around, and wan
 | JLCPCB | [Economic PCBA, top side (all parts except U4, DC1/DC2, J1/J2)](https://jlcpcb.com) | JLCPCB | 2 | 70.69 | 141.37 |
 | JLCPCB | [Keystone 3568 mini blade fuse holder (C5249699, idle-parts stock)](https://jlcpcb.com/partdetail/C5249699) | JLCPCB | 4 | 1.21 | 4.84 |
 | JLCPCB | Shipping (DHL) and remaining fees | JLCPCB | 1 | 11.99 | 11.99 |
-| Tools | Soldering iron (Fabricate allocation) | TBD | 1 | 5.00 | 5.00 |
 | AliExpress | [ESP32-S3-WROOM-1-N8 module (variant N8 / ESP32-S3-WROOM-1)](https://www.aliexpress.com/item/1005009821177670.html) | AliExpress | 1 | 3.52 | 3.52 |
 | AliExpress | [DC-005 5.5×2.1 mm DC jack, 10 pcs](https://www.aliexpress.com/item/4001206395694.html) | AliExpress | 1 | 1.10 | 1.10 |
 | AliExpress | [2.54 mm female header 1×5, 10 pcs (J2; one cut to 3 for J1)](https://www.aliexpress.com/item/1005012221919117.html) | AliExpress | 1 | 1.69 | 1.69 |
@@ -35,6 +34,6 @@ I made this project mostly because I had a lot of car dashboards around, and wan
 | AliExpress | Shipping | AliExpress | 1 | 14.11 | 14.11 |
 | AliExpress | Coupon | AliExpress | 1 | -3.99 | -3.99 |
 | AliExpress | GST (10%) | AliExpress | 1 | 5.99 | 5.99 |
-| **TOTAL** | | | | | **238.91** |
+| **TOTAL** | | | | | **233.91** |
 
 Bought later: X27.168 stepper motor for the X-90 Speedo, LD2410C for the radar detection, second ESP32
