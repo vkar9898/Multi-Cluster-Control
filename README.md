@@ -36,3 +36,5 @@ I made this project mostly because I had a lot of car dashboards around, and wan
 | AliExpress | Coupon | AliExpress | 1 | -3.99 | -3.99 |
 | AliExpress | GST (10%) | AliExpress | 1 | 5.99 | 5.99 |
 | **TOTAL** | | | | | **238.91** |
+
+Bought later: X27.168 stepper motor for the X-90 Speedo, LD2410C for the radar detection, second ESP32
