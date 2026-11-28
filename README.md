@@ -7,8 +7,8 @@ I made this project mostly because I had a lot of car dashboards around, and wan
 # Pictures
 
 <img src="https://github.com/vkar9898/Multi-Cluster-Control/blob/main/images/raytraced_top.png" width="400">
-<img src="https://github.com/vkar9898/Multi-Cluster-Control/blob/main/images/raytraced_angled.png" width="400">
-<img src="https://github.com/vkar9898/Multi-Cluster-Control/blob/main/images/Angle_left.png" width="400">
+<img src="https://github.com/vkar9898/Multi-Cluster-Control/blob/main/images/raytraced_angle.png" width="400">
+<img src="https://github.com/vkar9898/Multi-Cluster-Control/blob/main/images/Angle_Left.png" width="400">
 <img src="https://github.com/vkar9898/Multi-Cluster-Control/blob/main/images/SHELF.jpg" width="400">
 <img src="https://github.com/vkar9898/Multi-Cluster-Control/blob/main/Wiring/Wiring.svg" width="400">
 
