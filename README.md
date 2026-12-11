@@ -29,10 +29,10 @@ Splitting it is necessary, as the clusters draw roughly 1-2A depending on the am
 
 Each input has:
  - a replaceable 5 A fuse (FH1, FH2)
- -  - a TVS diode (D2, D4)
-    - A P-MOSFET (Q1, Q2)
-    - A 470uF capacitor (C1, C2)
-    - An INA226 (U6, U7) that measured voltage and current on the rail
+ - a TVS diode (D2, D4)
+ - A P-MOSFET (Q1, Q2)
+ - A 470uF capacitor (C1, C2)
+ - An INA226 (U6, U7) that measured voltage and current on the rail
   
 ### 2. 5V / 3.3V regulators
 An AP63205 buck (U1) steps 12V down to 5V, and an AP2112K LDO (U2) then steps 5V down to 3.3V for the ESP32 and logic chips. The red LED's are there to show power is present
@@ -81,6 +81,31 @@ CN2 - X-90, 12V, tach, gauges, X27 speedo, lamps
 CN3 - GT86, 12V, CAN, fuel, lamps
 CN4 - F10, 12V, CAN
 
+
+
+# How it goes together
+
+The assembly is pretty simple
+1. Print the case and lid
+2. Solder ESP32, DC jacks and headers
+3. Put the board on the four cylinders and screw it down from underneath into the 35mm standoffs
+4. Plug in the light sensor and the radar
+5. Screw the lid on into the tops of the standoffs.
+
+Print settings: PLA, 0.2mm layer height, 20% infill.
+
+Supports: on, tree supports
+
+###Firmware
+The firmware is a PlatformIO project
+
+Currently its still test/bench firmware, not the final, some commands:
+ - status: shows what is on
+ - 'w126', 'x90', 'gt86', 'f10': selects a cluster
+ - 'tpic', 'pca', 'can1', 'can2', 'i2cscan': low-level tests for the shift registers, PWM chip, etc
+ - 'off': turns everything off
+ - 'help': litss the commands
+
 # BOM
 
 | Section | Item | Supplier | Qty | Price | Total |
@@ -106,4 +131,4 @@ CN4 - F10, 12V, CAN
 | AliExpress | GST (10%) | AliExpress | 1 | 7.25 | 7.25 |
 | **TOTAL** | | | | | **244.28** |
 
-Bought later: X27.168 stepper motor for the X-90 Speedo, LD2410C for the radar detection, second ESP32
+Bought later: LD2410C for the radar detection, second ESP32
