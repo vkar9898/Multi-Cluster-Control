@@ -3,7 +3,7 @@ title: "Multi-Cluster-Control"
 github: "https://github.com/vkar9898/Multi-Cluster-Control"
 description: "One PCB that controls 4 real car instrument clusters independently, from 1980s analogue gauges requiring AC, to modern CAN-bus dashboards, all running independently from a single ESP32."
 created_at: "2026-10-15"
-total_time: "22h 36m"
+total_time: "24h 6m"
 ---
 
 # October 23, 2026: Began the schematic
@@ -208,3 +208,14 @@ Now it is almost ready to ship, only editing BOM is required.
 Timelapse: https://lapse.hackclub.com/timelapse/UlKB89tRcIEE
 
 **Total time spent: 2h**
+
+# December 10, 2026: Created a case
+<!-- fabricate:entry 5747 -->
+
+As per the reviewers suggestions, I decided to create my own case in Autodesk Fusion. My first time creating a case like this in a CAD like Fusion, so at the start I was a little bit slow. The main CN's, the USBC connector, and the DC jacks were all off centre, so I had to adjust them (and the extrusion for the jacks). I decided to add vents in the form of car logos, although they're mostly unnecessary (it dissipates 1-2W as heat lol). The F10 body cutout in the corner is necessary though, it provides a window of light for the J1 light sensor. Hopefully this case looks good!
+
+I'm planning on using heat-set inserts, as they're strong, easy, and can be screwed and unscrewed plenty of times.
+
+Timelapse: https://lapse.hackclub.com/timelapse/n4dVuRv0gLjL
+
+**Total time spent: 1h 30m**
